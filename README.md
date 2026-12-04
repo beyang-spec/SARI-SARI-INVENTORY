@@ -1,10 +1,14 @@
-# Project 4 – Importing WBS Grocery Inventory
+# GROCERY SARI-SARI INVENTORY
 
 ## Project Description
-This repository contains the Work Breakdown Structure (WBS) for our Project 4.
+
+This repository contains the Work Breakdown Structure (WBS), SRS, HLD, LLD, and Test Cases for our Project 4.
 
 ## Project Files
-- `PROJECT 03.csv` – Contains the Work Breakdown Structure (WBS) of our project.
+
+- `PROJECT 03.csv` – Updated Work Breakdown Structure (WBS)
+- `grocery-pos.zip` – Complete project source code
 
 ## Purpose
-The purpose of this repository is to organize and document the project's tasks and deliverables using GitHub.
+
+This repository is used to organize our project documents, task breakdown, and code for the Sari-Sari Inventory System.

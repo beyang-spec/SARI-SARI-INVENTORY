@@ -2,7 +2,7 @@
 
 ## Project Description
 
-This repository contains the Work Breakdown Structure (WBS), Software Requirements Specification (SRS), High-Level Design (HLD), Low-Level Design (LLD), and Test Cases for our Project 4.
+This repository contains the Work Breakdown Structure (WBS), Software Requirements Specification (SRS), High-Level Design (HLD), Low-Level Design (LLD), and Test Cases for our Project.
 
 ## Project Files
 

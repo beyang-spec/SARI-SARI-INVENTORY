@@ -4,15 +4,16 @@
 0.2,    System Architecture & Workflow,"Plan HTML/CSS/JavaScript frontend, PHP backend, and MySQL database",Bhebin Austria,1,0.1,30-Sep-26,07-Oct-26,01/10/2026,07/10/2026,Complete
 0.3,    Database Design,"Design tables for users, products, sales, sale items, and stock records",Beatriz Madrona,1,0.1,30-Sep-26,07-Oct-26,01/10/2026,07/10/2026,Complete
 0.4,    UI/UX Wireframes,"Sketch login, dashboard, product, checkout, and report screens",Jennylyn Gerardo,1,0.1,30-Sep-26,07-Oct-26,02/10/2026,07/10/2026,Complete
-1,Login & Account Module,,,1,-,28-Oct-26,03-Nov-26,,,Not Started
-1.1,    Build Login and Registration Screens,Create responsive login and account creation forms,Jennylyn Gerardo,1,0.4,28-Oct-26,28-Oct-26,,,Not Started
-1.1.1,        Form Validation,Validate required fields and input formats on client and server,Bhebin Austria,1,1.1,29-Oct-26,29-Oct-26,,,Not Started
-1.1.2,        Password Security,Hash passwords and verify credentials securely in PHP,Bhebin Austria,1,1.1.1,30-Oct-26,30-Oct-26,,,Not Started
-1.1.3,        PHP Session Handling,Create sessions and protect pages from unauthenticated access,Bhebin Austria,1,1.1.2,02-Nov-26,02-Nov-26,,,Not Started
-1.2,    Forgot Password and Logout,Provide account recovery flow and secure logout,Beatriz Madrona,1,1.1.3,03-Nov-26,03-Nov-26,,,Not Started
-2,Product Registration & Inventory Module,,,1,-,28-Oct-26,05-Nov-26,,,Not Started
-2.1,    Register Product,"Create product form for name, barcode, category, price, and stock",Jennylyn Gerardo,1,0.3,28-Oct-26,28-Oct-26,,,Not Started
-2.1.1,        Validate Product Fields,"Check required values, numeric prices, and unique barcode",Jennylyn Gerardo,1,2.1,29-Oct-26,29-Oct-26,,,Not Started
+1,Login & Account Module,,,1,-,28-Oct-26,03-Nov-26,,, Complete 
+
+1.1,    Build Login and Registration Screens,Create responsive login and account creation forms,Jennylyn Gerardo,1,0.4,28-Oct-26,28-Oct-26,,, Complete 
+1.1.1,        Form Validation,Validate required fields and input formats on client and server,Bhebin Austria,1,1.1,29-Oct-26,29-Oct-26,,, Complete 
+1.1.2,        Password Security,Hash passwords and verify credentials securely in PHP,Bhebin Austria,1,1.1.1,30-Oct-26,30-Oct-26,,, Complete 
+1.1.3,        PHP Session Handling,Create sessions and protect pages from unauthenticated access,Bhebin Austria,1,1.1.2,02-Nov-26,02-Nov-26,,, Complete 
+1.2,    Forgot Password and Logout,Provide account recovery flow and secure logout,Beatriz Madrona,1,1.1.3,03-Nov-26,03-Nov-26,,, Complete 
+2,Product Registration & Inventory Module,,,1,-,28-Oct-26,05-Nov-26,,, Complete 
+2.1,    Register Product,"Create product form for name, barcode, category, price, and stock",Jennylyn Gerardo,1,0.3,28-Oct-26,28-Oct-26,,, Complete 
+2.1.1,        Validate Product Fields,"Check required values, numeric prices, and unique barcode",Jennylyn Gerardo,1,2.1,29-Oct-26,29-Oct-26,,, Complete 
 2.1.2,        Save Product to MySQL,Use prepared statements to insert product records,Beatriz Madrona,1,2.1.1,30-Oct-26,30-Oct-26,,,Not Started
 2.2,    Search and View Products,Display products with keyword/barcode search,Beatriz Madrona,1,2.1.2,02-Nov-26,02-Nov-26,,,Not Started
 2.2.1,        Product List and Details,"Show product name, barcode, selling price, and stock quantity",Jessabel Mantilla,1,2.2,03-Nov-26,03-Nov-26,,,Not Started
